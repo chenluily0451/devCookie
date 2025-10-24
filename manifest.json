@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "爱回收Session同步",
+  "version": "1.0",
+  "description": "Copy session cookies from a remote domain to localhost for development.",
+  "permissions": [
+    "cookies",
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "icons": {
+    "16": "./icons/favicon.ico",
+    "48": "./icons/favicon.ico",
+    "128": "./icons/favicon.ico"
+  },
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "爱回收Session同步"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
